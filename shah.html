@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+      
+ height: 9cm;
+        width: 8cm;
+        background-color: brown;    
+        border:2px solid red ;
+        display: none;
+    
+    }
+</style> 
+<body>
+<h3> select your hobbies</h3>
+
+<br><input type="checkbox" name="hobby" value="reading">reading
+
+<br><input type="checkbox"name="hobby"value="writing">writing
+
+<br><input type="checkbox"name="hobby"value="cycling">cycling
+
+<br>
+<button type="submit" id="gethobbies"> get hobbies</button>
+    
+<script src="shah.js"></script>
+
+<script>
+        $(document).ready(function(){
+       $("#gethobbies").click(function(){
+        $('input[name = "hobby"]:checked').each(function(){
+            alert($(this).val())
+       
+         
+        })
+        })
+    })
+    </script>
+</body>
+</html>
